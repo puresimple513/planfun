@@ -1,6 +1,6 @@
 # Privacy Policy for PlanFun
 
-**Effective date: [PUT_LAUNCH_DATE, e.g. 15 July 2026]**
+**Effective date: [15 July 2026]**
 
 This Privacy Policy explains how PlanFun ("the App," "we," "us," or "our") handles information when you use the App. PlanFun is a family planning and organizing app that includes a shared calendar, habit checklist, mood and sleep tracking, expenses, chores, and a reward "Star Jar."
 

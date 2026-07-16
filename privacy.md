@@ -7,7 +7,7 @@ This Privacy Policy explains how PlanFun ("the App," "we," "us," or "our") handl
 ## 1. Who we are
 
 - **Developer:** Pure and Simple
-- **Contact email:** puresimple513@gmail.com
+- **Contact email:** pure.simple513@gmail.com
 - **Country of operation:** Malaysia
 
 ## 2. The short version
@@ -69,4 +69,4 @@ We may update this Privacy Policy from time to time. Material changes will be re
 
 If you have any questions about this Privacy Policy, contact us at:
 
-**puresimple513@gmail.com**
+**pure.simple513@gmail.com**
